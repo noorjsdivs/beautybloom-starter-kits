@@ -1,0 +1,49 @@
+{
+  "name": "beautybloom-starter-kits",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free starter kit and Postman collection for Beauty Bloom, a full-stack e-commerce store: Next.js 16 storefront, admin dashboard and seller portal, Express 5 REST API and Expo app in one Turborepo",
+  "homepage": "https://preview.beauty.reactbd.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noorjsdivs/beautybloom-starter-kits.git"
+  },
+  "author": "ReactBD (https://reactbd.com)",
+  "keywords": [
+    "ecommerce",
+    "nextjs",
+    "express",
+    "react-native",
+    "expo",
+    "admin-dashboard",
+    "seller-portal",
+    "turborepo",
+    "postman-collection",
+    "starter-kit",
+    "typescript",
+    "tailwindcss"
+  ],
+  "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": ">=24",
+    "pnpm": ">=11"
+  },
+  "scripts": {
+    "dev": "turbo run dev --filter=!@beauty-bloom/mobile",
+    "dev:web": "turbo run dev --filter=@beauty-bloom/web",
+    "dev:admin": "turbo run dev --filter=@beauty-bloom/admin",
+    "dev:api": "turbo run dev --filter=@beauty-bloom/api",
+    "dev:mobile": "turbo run dev --filter=@beauty-bloom/mobile",
+    "build": "turbo run build",
+    "validate:data": "turbo run validate --filter=@beauty-bloom/sample-data",
+    "typecheck": "turbo run typecheck",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "check": "turbo run build typecheck && biome ci ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.15",
+    "turbo": "^2.11.16",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "@beauty-bloom/ui/theme.css";
+
+/* Classes used by the shared pieces. */
+@source "../../../../packages/ui/src";

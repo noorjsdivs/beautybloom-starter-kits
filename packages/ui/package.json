@@ -1,0 +1,30 @@
+{
+  "name": "@beauty-bloom/ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Theme, logo and the pieces the storefront and the dashboard share",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    "./theme.css": "./src/theme.css",
+    "./*": "./src/*.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@beauty-bloom/sample-data": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^19.3.0"
+  },
+  "devDependencies": {
+    "@beauty-bloom/typescript-config": "workspace:*",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.0",
+    "typescript": "^6.0.3"
+  }
+}

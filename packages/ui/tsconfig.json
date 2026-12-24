@@ -1,0 +1,7 @@
+{
+  "extends": "@beauty-bloom/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "plugins": []
+  },
+  "include": ["src"]
+}

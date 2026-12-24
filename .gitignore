@@ -1,0 +1,27 @@
+node_modules
+.turbo
+.next/
+out/
+next-env.d.ts
+dist/
+build/
+coverage/
+
+# env files: only .env.example is committed
+.env
+.env.*
+!.env.example
+
+.expo/
+expo-env.d.ts
+apps/mobile/ios
+apps/mobile/android
+.DS_Store
+*.pem
+*.tsbuildinfo
+*.log
+.vercel
+
+# Notes `next dev` writes for itself
+apps/*/AGENTS.md
+apps/*/CLAUDE.md
