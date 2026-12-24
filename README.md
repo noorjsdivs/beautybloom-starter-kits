@@ -11,6 +11,7 @@
 [**Live store**](https://beauty.reactbd.com) ·
 [**Live dashboard**](https://admin.beauty.reactbd.com) ·
 [**Documentation**](https://preview.beauty.reactbd.com/docs/overview) ·
+[**Watch the course**](https://youtu.be/X2MfreAC4zU) ·
 [**Postman collection**](#postman-collection) ·
 [**Get the full source code**](https://buymeacoffee.com/reactbd/e/596953)
 
@@ -139,11 +140,11 @@ Try it before you buy. The demo sign-ins are already filled in:
 
 ## The 19-hour course
 
-<a href="https://www.youtube.com/@reactjsBD">
+<a href="https://youtu.be/X2MfreAC4zU">
   <img src=".github/assets/course.jpg" alt="Build a full-stack e-commerce store with Next.js 16, Express and PostgreSQL: a 19-hour course" width="100%" />
 </a>
 
-The free video course builds the API, storefront, dashboard and seller portal from an empty folder. It's coming to the [ReactBD YouTube channel](https://www.youtube.com/@reactjsBD): subscribe so you don't miss it. Part two will build the mobile app.
+The free video course builds the API, storefront, dashboard and seller portal from an empty folder. [**Watch it on YouTube**](https://youtu.be/X2MfreAC4zU). Part two will build the mobile app: [subscribe](https://www.youtube.com/@reactjsBD) so you don't miss it.
 
 ## Work on the kit
 
