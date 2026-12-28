@@ -57,7 +57,7 @@ For the mobile app, run `pnpm dev:mobile` and press `i` to open it in the iOS Si
 | `apps/mobile` | Product list and product screen | Expo SDK 58, React Native |
 | `packages/sample-data` | Typed sample records and every money rule, checked on each build | TypeScript |
 | `packages/ui` | Colours, logo and shared pieces | React 19 |
-| `postman` | The course's API collection and its environment | Postman |
+| `postman` | The API collection and the iPhone app's collection, each with its environment | Postman |
 
 ```mermaid
 flowchart LR
@@ -80,7 +80,19 @@ The kit is a starting point. Sign-in, the basket, checkout, payments and the dat
 3. Pick **Beauty Bloom · local** as the environment. Its `baseUrl` is `http://localhost:8000/api`.
 4. Start the API, then send **Foundations → Health**.
 
-**Which API does it need?** The collection is written for the full API that you build in the course. This kit answers the public reads: health, products, categories and brands. Everything else returns 404 here, and a few tests fail because the kit has no database, crawler blocking or filter counts.
+### The iPhone app's requests
+
+A second, smaller collection has the 66 requests the iPhone app makes, in 8 folders, in the order the app is built.
+
+1. Download [the app's collection](postman/beauty-bloom-mobile.postman_collection.json) and [its environment](postman/beauty-bloom-mobile.postman_environment.json), and import both.
+2. Pick **Beauty Bloom · mobile** as the environment.
+3. Run the folders from the top, because each one saves ids that the next one needs. Before **The people behind it**, fill in `adminEmail` and `adminPassword` with your own local administrator.
+
+Use it only with a local test shop: it creates accounts and orders, and deletes an account at the end.
+
+### Which API do they need?
+
+Both collections are written for the full API that you build in the course. This kit answers the public reads: health, products, categories and brands. Everything else returns 404 here, and a few tests fail because the kit has no database, crawler blocking or filter counts.
 
 Try the kit's API without Postman:
 
